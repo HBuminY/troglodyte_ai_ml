@@ -1,0 +1,23 @@
+{
+  "name": "troglodyte-ml-ranking-engine",
+  "version": "1.0.0",
+  "description": "Synthetic-data powered datacenter-greenhouse ranking engine for Troglodyte.AI",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "train": "node scripts/train-and-rank.js",
+    "train:strong": "node scripts/train-and-rank.js --strong",
+    "infer": "node examples/inference.js",
+    "serve": "node server.js",
+    "api:client": "node examples/api-client.js",
+    "start": "node scripts/train-and-rank.js"
+  },
+  "keywords": [
+    "ranking",
+    "sustainability",
+    "logistic-regression",
+    "troglodyte"
+  ],
+  "author": "",
+  "license": "MIT"
+}

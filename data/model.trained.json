@@ -1,0 +1,25 @@
+{
+  "weights": [
+    0.1298505325447114,
+    1.2063269465064401,
+    -0.25216697585638365,
+    0.08348024195889578,
+    -2.0986018540895577
+  ],
+  "bias": -5.2835652434024505,
+  "ranges": {
+    "minUsableHeat": 205.33607033193175,
+    "maxUsableHeat": 33183.22808714256,
+    "minCarbonSaving": 687.558423726743,
+    "maxCarbonSaving": 27127.77707592494
+  },
+  "trainingStats": {
+    "iterationsRequested": 300000,
+    "iterationsCompleted": 300000,
+    "stoppedByTime": false,
+    "durationMs": 75311,
+    "learningRate": 0.08,
+    "l2": 0.0003,
+    "maxTrainingMs": 300000
+  }
+}
